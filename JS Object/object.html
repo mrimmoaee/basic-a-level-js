@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      const order = {
+        orderNumber: 100,
+        custName: "Evan",
+        orderDate: "10th July",
+        orderValue: 125.5,
+        orderShipping: 10.0,
+
+        calcTotal: function () {
+          return this.orderValue + this.orderShipping;
+        },
+      };
+
+      let total = order.calcTotal();
+
+      console.log(total);
+    </script>
+  </body>
+</html>

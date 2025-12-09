@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Number of Cars Name</h1>
+    <p id="demo"></p>
+
+    <script>
+      const cars = ["BMW", "Volvo", "Saab", "Ford", "Fiat", "Audi"];
+      console.log("car's length is " + cars.length);
+
+      let text = "";
+      // text += cars[0] + "<br>";
+      // text += cars[1] + "<br>";
+      // text += cars[2] + "<br>";
+      // text += cars[3] + "<br>";
+      // text += cars[4] + "<br>";
+      // text += cars[5] + "<br>";
+
+      for (let i = 0; i < cars.length; i++) {
+        text += cars[i] + "<br>";
+      }
+
+      document.getElementById("demo").innerHTML = text;
+
+      // 9 lines of code
+    </script>
+  </body>
+</html>

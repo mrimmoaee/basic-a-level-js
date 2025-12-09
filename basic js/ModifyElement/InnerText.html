@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .newClass {
+        color: red;
+      }
+
+      .oldClass {
+        color: purple;
+      }
+    </style>
+  </head>
+  <body>
+    <p id="myElement" class="oldClass">Real Text</p>
+    <!-- <a href="https://www.google.com/">Google</a> -->
+
+    <script>
+      // document.getElementById("myElement").innerHTML = "<strong>Hello</strong>";
+      // document.getElementById("myElement").textContent =
+      //   "<strong>Hello</strong>";
+
+      // https://www.w3schools.com/
+
+      // document.getElementsByTagName("a")[0].href = "https://www.w3schools.com/
+      // document.getElementById("myElement").style.backgroundColor = "red";
+      document.getElementById("myElement").classList.remove("oldClass");
+      document.getElementById("myElement").classList.add("newClass");
+    </script>
+  </body>
+</html>

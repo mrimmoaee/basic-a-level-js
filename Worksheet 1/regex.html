@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Validation</title>
+  </head>
+  <body>
+    <input type="password" id="password" /> <br />
+    <button onClick="validatePassword()">Submit</button>
+
+    <script>
+      function validatePassword() {
+        let password = document.getElementById("password").value;
+        let regex = /^[A-Z]{3}[0-9]{4}$/;
+        let result = regex.test(password);
+        console.log(result);
+        if (result) {
+          window.alert("Good code");
+        } else {
+          window.alert("bad code");
+        }
+      }
+    </script>
+  </body>
+</html>
